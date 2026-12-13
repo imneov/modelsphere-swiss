@@ -1,0 +1,11 @@
+apiVersion: v1
+group: modelsphere.dev
+name: swiss
+version: 0.7.5
+displayName: Swiss
+description: Model deployment control plane for ModelSphere.
+provides:
+  - capability: swiss.modelsphere.dev/gateway
+    version: v1
+compatibility:
+  kubeVersion: ">=1.25.0"
